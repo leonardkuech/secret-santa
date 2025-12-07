@@ -28,6 +28,7 @@ wheels/
 
 
 *.json
+*.png
 # Exclude sensitive information if any (e.g., a file with passwords)
 # secrets.py
 # .env

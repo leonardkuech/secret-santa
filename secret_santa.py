@@ -11,17 +11,7 @@ from email.mime.image import MIMEImage
 # Enter the participants with their email addresses here
 # Names must be unique
 participants = {
-    "Luc": "ulzkw@student.kit.edu",
     "Leo": "leonard.kuech@gmail.com",
-    "Finn": "luki_s3@web.de",
-    "Matija": "mp2003@pjevic.de",
-    "Nicolas": "nicjoe@outlook.de",
-    "Jakob": "jakob@lenkenet.de",
-    "Shazad": "shahzadfahimkhan@gmail.com",
-    "Simon": "sbuskase@gmail.com",
-    "Erik": "erik.steinke@web.de",
-    "Luke": "luke@obermeyers.net",
-    "Carl": "c.spickschen@gmx.de",
 }
 
 # SMTP Server Settings (Example for Gmail)
